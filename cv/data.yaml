@@ -24,9 +24,10 @@ links:
 website: "https://mrschyzo.github.io/about-me/"
 role: Software Engineer
 summary: >
-  I spent these years with the intent of getting continuously better in software engineering.
-  I have always had and I still have curiosity towards languages in order to improve everyday;
-  learning is a never ending process, especially in IT.
+  At Trade Republic (~10M customers) I own, from RFC to production monitoring, high-scale fintech systems end to end directly impacting UX.
+  Previously I juggled between multiple technologies and domains, both consultancy and product firm, from insurtech to luxury fashion,
+  from PHP to Rust, from SOAP to Apache Camel.
+  Never been afraid of learning any technology, paradigm, or domain that is needed to finish the job at hand.
 experienceStart: 2016
 jobs:
   - to: current
@@ -36,10 +37,12 @@ jobs:
       name: Trade Republic
       url: https://traderepublic.com/
     responsibilities:
-      - Maintain, extend, design, and develop backend systems for a new web user experience
-      - Go-to person for the instrument search, appropriateness testing, and portfolio chart systems
-      - Shipping end-to-end features and microservices, from RFC to ADR to production and monitoring
-    tech: [Kotlin, Spring, VertX, GH Actions, ScyllaDB, Elasticsearch, Kafka, Kafka Streams, Redis, PostgreSQL, RabbitMQ, Snowflake, Docker, k8s, LGTM stack, AWS]
+      - "Portfolio chart (~10M customers, 4k req/s): co-designed its ScyllaDB rewrite; improved the system by cutting wrong-chart tickets 82% and monthly savings-plan backlog from 5M to ~0"
+      - Built the Pro Trading screener backend, incl. a solo-built Kafka Streams engine for 396 indicator families; ~400k users in 4 months
+      - Owned instrument search for 2 years; A/B-tested ranked lists lifted search-to-trade 10%
+      - Shipped appropriateness tests, MiFIR CFD reporting and crypto statements end to end with no incidents
+      - Go-to engineer for the chart and Pro Trading backend; previously for search and appropriateness testing.
+    tech: [Kotlin, Spring, VertX, GH Actions, ScyllaDB, Elasticsearch, Kafka, Kafka Streams, Redis, PostgreSQL, RabbitMQ, Snowflake, Docker, k8s, LGTM stack, AWS, Claude code]
   - to: 2022/04
     from: 2021/05
     role: Software Engineer
@@ -47,9 +50,8 @@ jobs:
       name: Prima Assicurazioni
       url: https://prima.it/
     responsibilities:
-      - Develop Agents' platform Backend in Rust
-      - Develop Agents' platform Frontend in Elm
-      - Collaborating via code reviews and pair programming (driver-navigator style)
+      - "Extended Prima's agent platform for selling insurance across Italy: Rust backend, Elm frontend"
+      - Collaborated via code reviews and pair programming (driver-navigator style)
     tech: [Rust, Docker, Elm, GraphQL, k8s, RabbitMQ, PostgreSQL, Datadog]
   - to: 2021/05
     from: 2018/09
@@ -58,9 +60,9 @@ jobs:
       name: Extra Red
       url: https://www.extrasys.it/en/red
     responsibilities:
-      - Develop Apache Camel routes
-      - Develop Spring REST services
-      - DevOps engineering with OCP 3.x and Jenkins
+      - Built Camel/Spring integrations for a major bank and a luxury-fashion brand
+      - Supported shifting legacy PHP apps onto OpenShift for the same luxury-fashion brand
+      - Built a Jenkins/OpenShift CI/CD pipeline from scratch for an internal research project
     tech: [Camel, Spring, Jenkins, OCP, Docker, Java8+, GitLab, RDBMS, ActiveMQ]
   - to: 2018/05
     from: 2016/09
@@ -69,27 +71,17 @@ jobs:
       name: M.E.T.A. Srl
       url: https://gruppometa.it/
     responsibilities:
-      - Develop features in digital publishing back-ends
-      - Extending websites of cultural authorities
+      - Publishing back-ends for a teachers' textbook platform; improving Solr search for a cultural institution
     tech: [PHP, MySQL, Solr, Git, GitLab, Bash]
   - to: 2016/08
-    from: 2015/12
-    role: Backend Developer
-    company:
-      name: Siter Srl
-      url: https://siter.it/
-    responsibilities:
-      - Extend company main product either by changing the codebase or by creating external executables (e.g. SOAP consumers, IMAP desktop apps, etc.)
-    tech: [VB6, C#, Java 7, .NET 4, RDBMS]
-  - to: 2015/10
     from: 2015/07
-    role: Internship
+    role: Backend Developer (started as intern)
     company:
       name: Siter Srl
       url: https://siter.it/
     responsibilities:
-      - Develop a SOAP service and consumer for the company's main product DB
-    tech: [VB6, C#, Java 7, .NET 4, RDBMS]
+      - Integrated municipal building-permit software with public administration (SOAP, PEC via IMAP)
+    tech: [VB6, C#, Java 7, .NET 4, SQL Server]
 skills:
   languages:
     pro: [Kotlin, Java, C#, Rust, VB, PHP]
@@ -97,8 +89,8 @@ skills:
   frameworks: [Spring, VertX, Quarkus, Apache Camel, .NET Core, Actix Web, Kafka Streams, Selenium]
   tools: [Maven, Gradle, NuGet, Cargo, Pip, Git, Docker, IntelliJ IDEA, VSCode, Visual Studio, Insomnia, Postman, Paw, Claude code]
   platforms: [
-    OCP, Kubernetes, AWS, EAP, GitHub, GitLab, Quay.io, Kafka,
-    Datadog, Jira, Terraform, PostgreSQL, MySQL, Redis, Elasticsearch,
+    Kubernetes, AWS, EAP, GitHub, GitLab, Quay.io, Kafka,
+    OCP, LGTM, Jira, Terraform, PostgreSQL, MySQL, Redis, Elasticsearch,
     ScyllaDB, Terraform, SonarCloud, RabbitMQ, ActiveMQ, JBoss Fuse
   ]
 speaks:
